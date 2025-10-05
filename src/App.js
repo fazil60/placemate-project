@@ -24,8 +24,8 @@ import DepartmentRegisterPage from './DepartmentRegisterPage';
 import PlacementReadinessPage from './PlacementReadinessPage';
 import DepartmentNoticesPage from './DepartmentNoticesPage';
 import ManageStudentsPage from './ManageStudentsPage';  
-import ResumeGeneratePage from './ResumeGeneratePage';
-import ResumeResultPage from './ResumeResultPage';
+import ResumeBuilderPro from './resume/ResumeBuilderPro';
+import TestResumeBuilder from './TestResumeBuilder';
 import './App.css';
 
 function App() {
@@ -58,8 +58,8 @@ function App() {
           <Route path="/placement-readiness" element={<PlacementReadinessPage />} />
           <Route path="/department-notices" element={<DepartmentNoticesPage />} />
           <Route path="/manage-students" element={<ManageStudentsPage />} />
-          <Route path="/resume-generate" element={<ResumeGeneratePage />} />
-          <Route path="/resume-result" element={<ResumeResultPage />} />
+          <Route path="/ai-resume-builder" element={<ResumeBuilderPro />} />
+          <Route path="/test-resume-builder" element={<TestResumeBuilder />} />
 
           {/* Add dashboards as needed */}
         </Routes>
